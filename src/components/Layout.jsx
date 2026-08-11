@@ -34,8 +34,9 @@ function Layout() {
       </header>
       
       {/* Route Content */}
-      <Outlet />
-
+      <main className="pt-20 min-h-screen">
+        <Outlet />
+      </main>
       <footer className="bg-surface-container-low mt-section-gap py-section-gap">
         <div className="max-w-container-max mx-auto px-margin-desktop grid grid-cols-1 md:grid-cols-4 gap-gutter">
           <div className="flex flex-col gap-base">
