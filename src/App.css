@@ -1,0 +1,6 @@
+/* 
+  App.css is deprecated. 
+  All styles are now managed using Tailwind CSS v4 classes directly in the components, 
+  and custom styles or theme definitions are configured in src/index.css.
+  You can safely delete this file if needed.
+*/
